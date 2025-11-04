@@ -13,7 +13,7 @@
 }
 
 .content {
-    padding-top: 28px;
+    padding-top: 5%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -79,6 +79,10 @@
 
 .catalog__list-text:hover {
     text-shadow: 3px 4px 5px rgba(255, 255, 255, 0.25);
+}
+
+.catalog__listitem {
+    padding-bottom: 6px;
 }
 
 .navigation {
